@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reservation | Ayra Villa Sembalun</title>
+<meta name="description" content="Pesan Ayra Villa Sembalun lewat WhatsApp. Isi formulir, pesan tersusun otomatis.">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="top"></header>
+<main>
+<div class="page-head wrap"><p class="eyebrow">Reservation</p><h1>Reserve Your Stay.</h1></div>
+<section><div class="wrap res">
+<form id="rf" novalidate>
+<label class="full">Nama lengkap<input name="nama" autocomplete="name"><span class="e" data-e="nama"></span></label>
+<label class="full">Nomor WhatsApp tamu<input name="hp" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xxxxxxxxxx"><span class="e" data-e="hp"></span></label>
+<label>Check-in<input name="cin" type="date"><span class="e" data-e="cin"></span></label>
+<label>Check-out<input name="cout" type="date"><span class="e" data-e="cout"></span></label>
+<label>Jumlah tamu<input name="tamu" type="number" min="1" value="2"><span class="e" data-e="tamu"></span></label>
+<label>Paket menginap<select name="paket"><option value="">Pilih paket</option></select><span class="e" data-e="paket"></span></label>
+<label class="full">Catatan tambahan<textarea name="note" rows="3"></textarea></label>
+<button class="btn full" type="submit">Reserve via WhatsApp</button></form>
+<aside class="card note"><h3>Ketentuan Pemesanan</h3><ul id="terms"></ul></aside></div></section>
+</main>
+<footer id="foot"></footer>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/reservation.js"></script>
+</body>
+</html>
