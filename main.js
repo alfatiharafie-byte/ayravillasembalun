@@ -6,11 +6,11 @@
   };
   var links = P.map(function (p) { return '<li><a href="' + p[0] + '"' + (p[0] === cur ? ' class="on" aria-current="page"' : '') + '>' + p[1] + '</a></li>'; }).join('');
   var top = document.getElementById('top');
-  if (top) top.innerHTML = '<div class="bar"><a class="brand" href="index.html"><img src="images/logo-icon.png" alt="Logo Ayra Villa"><span>Ayra Villa<small>Sembalun</small></span></a>' +
+  if (top) top.innerHTML = '<div class="bar"><a class="brand" href="index.html"><img src="logo-icon.png" alt="Logo Ayra Villa"><span>Ayra Villa<small>Sembalun</small></span></a>' +
     '<button id="burger" aria-label="Buka menu" aria-expanded="false"><i></i><i></i><i></i></button>' +
     '<nav id="menu"><ul>' + links + '</ul><a class="btn sm" href="reservation.html">Book Now</a></nav></div>';
   var foot = document.getElementById('foot');
-  if (foot) foot.innerHTML = '<div class="fgrid"><div><img class="flogo" src="images/logo-icon.png" alt="Logo Ayra Villa"><h3>Ayra Villa Sembalun</h3><p>Experience Rinjani, Feel at Home.</p><p>Sembalun, Lombok</p></div>' +
+  if (foot) foot.innerHTML = '<div class="fgrid"><div><img class="flogo" src="logo-icon.png" alt="Logo Ayra Villa"><h3>Ayra Villa Sembalun</h3><p>Experience Rinjani, Feel at Home.</p><p>Sembalun, Lombok</p></div>' +
     '<div><h4>Quick Links</h4><ul>' + links.replace(/ class="on" aria-current="page"/, '') + '</ul></div>' +
     '<div><h4>Connect</h4><ul><li><a href="' + C.ig + '" target="_blank" rel="noopener"><span data-i="ig"></span> Instagram</a></li>' +
     '<li><a href="' + C.maps + '" target="_blank" rel="noopener">Google Maps</a></li>' +
